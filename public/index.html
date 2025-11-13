@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Suitrii.com - Premium Women's Suits</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header class="header" id="header">
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-brand">
+    <img src="images/logo.jpg" alt="Suitrii Logo" class="logo-img" />
+    <h1 class="brand-name">Suitrii.com</h1>
+</div>
+                
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#home" class="nav-link active">Home</a>
+                    <a href="#shop" class="nav-link">Shop</a>
+                    <a href="#categories" class="nav-link">Categories</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <a href="#cart" class="nav-link cart-link">Cart <span class="cart-count">0</span></a>
+                </div>
+                
+                <div class="nav-toggle" id="nav-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h2 class="hero-title">Unleash Your Style with Suitrii</h2>
+                <p class="hero-subtitle">Discover our premium collection of women's suits designed for the modern professional</p>
+                <button class="btn btn--primary hero-cta">Explore Collection</button>
+            </div>
+            <div class="hero-image">
+                <div class="hero-banner">
+                    <img src="images/a.png" alt="Professional Woman in Suit" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Filters Section -->
+    <section class="filters-section" id="shop">
+        <div class="container">
+            <h3 class="section-title">Shop Our Collection</h3>
+            <div class="filters">
+                <div class="filter-group">
+                    <label class="filter-label">Filter by Color:</label>
+                    <select class="form-control filter-select" id="color-filter">
+                        <option value="">All Colors</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label">Filter by Size:</label>
+                    <select class="form-control filter-select" id="size-filter">
+                        <option value="">All Sizes</option>
+                        <option value="S">Small (S)</option>
+                        <option value="M">Medium (M)</option>
+                        <option value="L">Large (L)</option>
+                        <option value="XL">Extra Large (XL)</option>
+                        <option value="XXL">XXL</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label class="filter-label">Sort by Price:</label>
+                    <select class="form-control filter-select" id="price-filter">
+                        <option value="">Default</option>
+                        <option value="low-high">Price: Low to High</option>
+                        <option value="high-low">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section class="products-section" id="categories">
+        <div class="container">
+            <div class="products-grid" id="products-grid">
+                <!-- Products will be dynamically inserted here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h3 class="section-title">About Suitrii</h3>
+                <p class="about-text">At Suitrii, we believe every woman deserves to feel powerful and confident in her professional attire. Our carefully curated collection of premium suits combines timeless elegance with modern sophistication, crafted for the contemporary woman who values both style and substance.</p>
+                <div class="about-features">
+                    <div class="feature">
+                        <h4>Premium Quality</h4>
+                        <p>Finest fabrics and meticulous craftsmanship</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Perfect Fit</h4>
+                        <p>Tailored to complement every body type</p>
+                    </div>
+                    <div class="feature">
+                        <h4>Modern Designs</h4>
+                        <p>Contemporary styles for today's professional</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Modal -->
+    <div class="modal hidden" id="contact-modal">
+        <div class="modal-overlay" id="modal-overlay"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3>Contact to Order</h3>
+                <button class="modal-close" id="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="contact-options">
+                    <div class="contact-option">
+                        <h4>WhatsApp Us</h4>
+                        <p>Get instant response on WhatsApp</p>
+                        <a href="https://wa.me/917037960104"  target="_blank" class="btn btn--primary whatsapp-btn">
+                            Message on WhatsApp
+                        </a>
+                    </div>
+                    <!-- <div class="contact-divider">OR</div>
+                    <div class="contact-option">
+                        <h4>Send Inquiry</h4>
+                        <form class="contact-form" id="contact-form">
+                            <div class="form-group">
+                                <input type="text" class="form-control" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" class="form-control" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" class="form-control" placeholder="Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <textarea class="form-control" rows="4" placeholder="Message (include product name and size)" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full-width">Send Inquiry</button>
+                        </form>
+                    </div> -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4 class="footer-title">Suitrii.com</h4>
+                    <p class="footer-text">Premium women's suits for the modern professional</p>
+                    <div class="social-links">
+                        <a href="https://wa.me/917037960104" target="_blank" class="social-link">WhatsApp</a>
+                        <a href="https://instagram.com/suitrii.i" target="_blank" class="social-link">Instagram</a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h5 class="footer-subtitle">Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#shop">Shop</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h5 class="footer-subtitle">Contact Info</h5>
+                    <ul class="footer-links">
+                        <li>Phone: +91 7037960104</li>
+                        <li>Email: suitrii0011@gmail.com</li>
+                        <li><a href="#" class="footer-link">Privacy Policy</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Suitrii.com. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="app.js"></script>
+      <script type="module">
+    // Import Firebase from CDN
+    import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-app.js";
+    import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-firestore.js";
+    import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-auth.js";
+    import { getStorage, ref, uploadBytes } from "https://www.gstatic.com/firebasejs/10.12.3/firebase-storage.js";
+
+    // Your Firebase config
+    const firebaseConfig = {
+      apiKey: "AIzaSyDRmzrc7Uop7SMWB1zX5ys6QILml3yTHow",
+      authDomain: "suitrii.firebaseapp.com",
+      projectId: "suitrii",
+      storageBucket: "suitrii.appspot.com",
+      messagingSenderId: "828449951475",
+      appId: "1:828449951475:web:56c1c677bf8b8deb467186"
+    };
+
+    // Initialize Firebase
+    const app = initializeApp(firebaseConfig);
+    const db = getFirestore(app);
+    const auth = getAuth(app);
+    const storage = getStorage(app);
+    </script>
+
+</body>
+</html>
